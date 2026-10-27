@@ -16,6 +16,7 @@ backend/app/**/__pycache__/
 *.py[cod]
 *$py.class
 *.db
+.pgdata/
 
 # Environment variables
 .env
